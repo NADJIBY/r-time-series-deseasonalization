@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.RData
+*.png
+outputs/
+data/*.csv
